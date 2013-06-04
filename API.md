@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **REST API 1 Resources**
+[Wiki](Home) ▸ **REST API 1 Resources**
 
 ## Control Methods
 Resources to manage app activity with Google XMPP service
