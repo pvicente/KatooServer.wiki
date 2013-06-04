@@ -1,5 +1,7 @@
 ###POST /1/google/:appid
 
+Login of appid in KatooServer
+
 ###Resource URL
 https://katooserver.herokuapp.com/1/google:appid
 
