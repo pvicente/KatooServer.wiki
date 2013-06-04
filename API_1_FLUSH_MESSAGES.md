@@ -1,4 +1,4 @@
-> [API](API) ▸ **Flush messages API 1**
+[API](API) ▸ **Flush messages API 1**
 
 ###POST /1/google/messages/:appid
 Flush messages of appid and reset badgenumber to 0
@@ -14,8 +14,8 @@ https://katooserver/1/google/messages/:appid
 **JSON**
 ```
 {
- 'success': True, 
- 'reason': 'ok', 
+ "success": True, 
+ "reason": "ok", 
 }
 ```
 
