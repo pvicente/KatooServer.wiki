@@ -2,6 +2,9 @@
 
 Welcome to KatooServer wiki!. Here you can see doucmentation resources about this project.
 
+##Resources
+* [API](API)
+
 ## Wiki features
 
 This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
