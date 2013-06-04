@@ -13,4 +13,4 @@ Resources to manage app activity with Google XMPP service
 Resources to manage app messages
 
 * [GET /1/google/messages/:appid](API_1_GET_MESSAGES) - Get current messages of **appid**
-* [DELETE /1/google/messages/:appid](API_1_FLUST_MESSAGES) - Flush messages of **appid**
+* [DELETE /1/google/messages/:appid](API_1_FLUSH_MESSAGES) - Flush messages of **appid**
