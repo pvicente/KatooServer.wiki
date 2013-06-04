@@ -18,8 +18,8 @@ https://katooserver.herokuapp.com/1/google:appid
 **JSON**
 ```
 {
- 'success': True, 
- 'reason': 'ok'
+  "success": True, 
+  "reason": "ok"
 }
 ```
 
