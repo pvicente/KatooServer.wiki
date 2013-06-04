@@ -30,7 +30,7 @@ JSON:
            "data": "How are you?"
           }, 
          {
-          "msgid": 2,
+          "msgid": "2",
           "time": "2012-10-15T08:20:38.975220Z", 
           "chat_id": "user@gmail.com", 
           "data": "What are you doing here rightnow?"
