@@ -1,4 +1,6 @@
-[Wiki](Home) ▸ **REST API 1 Resources**
+#REST API 1 Resources
+
+Version 1 of KatooServer REST/API
 
 ## Control Methods
 Resources to manage app activity with Google XMPP service
@@ -8,5 +10,7 @@ Resources to manage app activity with Google XMPP service
 * [PUT /1/google/:appid](API_1_UPDATE_APP) - Updated data of **appid**
 
 ## Message Methods
+Resources to manage app messages
+
 * [GET /1/google/messages/:appid](API_1_GET_MESSAGES) - Get current messages of **appid**
 * [DELETE /1/google/messages/:appid](API_1_FLUST_MESSAGES) - Get current messages of **appid**
