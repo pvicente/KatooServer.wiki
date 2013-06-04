@@ -1,3 +1,4 @@
+[API](API) ▸ **Login API 1**
 ###POST /1/google/:appid
 
 Login of appid in KatooServer
