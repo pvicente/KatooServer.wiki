@@ -1,4 +1,4 @@
-[API](API) ▸ **Update App data**
+[API](API) ▸ **Update Application**
 
 ###PUT /1/google/:appid
 
