@@ -11,7 +11,7 @@ https://katooserver.herokuapp.com/1/google/:appid
 |:-------------|:--|:--|
 |**appid**|required|**String**: Application ID|
 |**token**|optional|**String**: OAUTH2 token to login with Google XMPP service|
-|**refreshtoken**|optional|**String**: OAUT2 refresh token to generate new tokens|
+|**refreshtoken**|optional|**String**: OAUTH2 refresh token to generate new tokens|
 |**resource**|optional|**String**: xmpp resource of app
 |**pushtoken**|optional|**String**: Push Notification Token. Client identifier to be used with the APNS to send notifications. Empty String if client doesn't have enabled push notifications |
 |**badgenumber**|optional|**Integer**: Badge number of app
