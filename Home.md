@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Welcome to KatooServer wiki!. Here you can see doucmentation resources about this project.
 
 ## Wiki features
 
