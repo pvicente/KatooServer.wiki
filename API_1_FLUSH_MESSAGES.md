@@ -1,6 +1,6 @@
 [API](API) ▸ **Flush messages API 1**
 
-###POST /1/google/messages/:appid
+###DELETE /1/google/messages/:appid
 Flush messages of appid and reset badgenumber to 0
 
 ###Resource URL
