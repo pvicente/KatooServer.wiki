@@ -21,7 +21,7 @@ https://katooserver.herokuapp.com/1/google:appid
 |**appid**|**Status Connected**|**Actions**|
 |:-------------|:--|:--|:--|:--|:--|
 | = | T | Client connected response  |
-| = | F | Remove current user and relogin |
+| = | F | Remove current user and relogin. OK Response |
 
 ###OK Response
 
