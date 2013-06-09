@@ -20,19 +20,19 @@ JSON:
           [{
            "msgid": "0",
            "time": "2012-10-15T08:19:55.796145Z", 
-           "chat_id": "user@gmail.com", 
+           "fromid": "user@gmail.com", 
            "data": "Hi"
           }, 
           {
            "msgid": "1",
            "time": "2012-10-15T08:20:11.456034Z", 
-           "chat_id": "user@gmail.com", 
+           "fromid": "user@gmail.com", 
            "data": "How are you?"
           }, 
          {
           "msgid": "2",
           "time": "2012-10-15T08:20:38.975220Z", 
-          "chat_id": "user@gmail.com", 
+          "fromid": "user@gmail.com", 
           "data": "What are you doing here rightnow?"
          }], 
 "len": 3,
