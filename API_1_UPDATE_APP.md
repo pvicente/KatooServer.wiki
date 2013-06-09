@@ -18,7 +18,14 @@ https://katooserver.herokuapp.com/1/google/:appid
 |**pushsound**|optional|**String**: Push Notification Sound. Sound name (including extension) configured by the user for notifications|
 |**lang**|optional|**String**: User language for custom push notification
 
-###Return
+### State Machine
+|**appid**|**Status Connected**|**Actions**|
+|:-------------|:--|:--|:--|:--|:--|
+| Found | T | OK Response  |
+| Found | F | 404 Not Found |
+| Not found | - | 404 Not Found |
+ 
+###OK Response
 **JSON**
 ```
 {
