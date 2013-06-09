@@ -20,8 +20,9 @@ https://katooserver.herokuapp.com/1/google:appid
 ### State Machine
 |**appid**|**Status Connected**|**Actions**|
 |:-------------|:--|:--|:--|:--|:--|
-| = | T | Client connected response  |
-| = | F | Remove current user and relogin. OK Response |
+| Found | T | Client connected response  |
+| Found | F | Remove current user and relogin. OK Response |
+| Not Found | - | Login user. OK Response |
 
 ###OK Response
 
