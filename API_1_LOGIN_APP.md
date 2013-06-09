@@ -17,12 +17,28 @@ https://katooserver.herokuapp.com/1/google:appid
 |**pushsound**|optional|**String**: Push Notification Sound. Sound name (including extension) configured by the user for notifications|
 |**lang**|optional|**String**: User language for custom push notification **Default**: en-US|
 
-###Return
+### State Machine
+|**appid**|**Status Connected**|**Actions**|
+|:-------------|:--|:--|:--|:--|:--|
+| = | T | Client connected response  |
+| = | F | Remove current user and relogin |
+
+###OK Response
+
 **JSON**
 ```
 {
   "success": True, 
   "reason": "ok"
+}
+```
+
+###Client connected response
+**JSON**
+```
+{
+  "success": False, 
+  "reason": "Already logged"
 }
 ```
 
