@@ -10,6 +10,12 @@ https://katooserver.herokuapp.com/1/google/messages/:appid
 |:-------------|:--|:--|
 |**appid**|required|**String**: Application ID|
 
+### State Machine
+|**appid**|**Actions**|
+|:-------------|:--|:--|:--|:--|:--|
+| Found | T | OK Response. Get all pending messages from appid  |
+| Not found | - | 404 Not Found |
+
 ###Return
 JSON:
 ```
