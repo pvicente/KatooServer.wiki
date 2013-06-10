@@ -9,7 +9,12 @@ https://katooserver/1/google/messages/:appid
 |**Parameters**|   |   |
 |:-------------|:--|:--|
 |**appid**|required|**String**: Application ID|
-|**badgenumber**|optional|**Integer**: badge number to reset, default 0|
+
+### State Machine
+|**appid**|**Status Connected**|**Actions**|
+|:-------------|:--|:--|:--|:--|:--|
+| Found | T | OK Response. Remove all messages from appid and reset badgenumber to 0  |
+| Not found | - | 404 Not Found |
 
 ###Return
 **JSON**
