@@ -9,6 +9,7 @@ https://katooserver.herokuapp.com/1/google:appid
 |**Parameters**|   |   |
 |:-------------|:--|:--|
 |**appid**|required|**String**: Application ID|
+|**jid**|required|**String**: XMPP JID|
 |**token**|required|**String**: OAUTH2 token to login with Google XMPP service|
 |**refreshtoken**|required|**String**: OAUTH2 refresh token to generate new tokens|
 |**resource**|required|**String**: xmpp resource of app
