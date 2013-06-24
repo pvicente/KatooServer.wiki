@@ -22,7 +22,7 @@ JSON:
 {
 "current_time": "2012-10-15T08:21:35.011605Z", 
 "success": true,
-"connected: true,
+"connected": true,
 "messages": 
           [{
            "msgid": "0",
