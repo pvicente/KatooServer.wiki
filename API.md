@@ -20,3 +20,4 @@ Resources to manage app contacts
 
 * [GET /1/google/contacts/:appid](API_1_GET_CONTACTS) - Get Contact's information of **appid**
 * [PUT /1/google/contacts/:appid](API_1_UPDATE_CONTACTS) - Update contact of **appid**
+* [DELETE /1/google/contacts/:appid](API_1_DELETE_CONTACTS) - Delete contacts of **appid**
