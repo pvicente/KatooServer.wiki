@@ -14,3 +14,9 @@ Resources to manage app messages
 
 * [GET /1/google/messages/:appid](API_1_GET_MESSAGES) - Get current messages of **appid**
 * [DELETE /1/google/messages/:appid](API_1_FLUSH_MESSAGES) - Flush messages of **appid**
+
+## Contact Methods
+Resources to manage app messages
+
+* [GET /1/google/contacts/:appid](API_1_GET_CONTACTS) - Get Contact's information of **appid**
+* [PUT /1/google/contacts/:appid](API_1_UPDATE_CONTACTS) - Update contact of **appid**
