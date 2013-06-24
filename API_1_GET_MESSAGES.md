@@ -21,7 +21,8 @@ JSON:
 ```
 {
 "current_time": "2012-10-15T08:21:35.011605Z", 
-"success": true, 
+"success": true,
+"connected: true,
 "messages": 
           [{
            "msgid": "0",
@@ -49,6 +50,9 @@ JSON:
 Server time in zulu format (UTC)
 
 ###success
+True or False
+
+###connected
 True or False
 
 ###messages
