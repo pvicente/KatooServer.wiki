@@ -2,7 +2,7 @@
 
 ###PUT /1/google/contacts/:appid
 
-Update application parameters
+Update a contact information of appid
 
 ###Resource URL
 https://katooserver.herokuapp.com/1/google/contacts/:appid
