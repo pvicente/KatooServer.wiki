@@ -16,6 +16,7 @@ https://katooserver.herokuapp.com/1/google:appid
 |**pushtoken**|optional|**String**: Push Notification Token. Client identifier to be used with the APNS to send notifications. Empty String if client doesn't have enabled push notifications |
 |**badgenumber**|optional|**Integer**: Badge number of app
 |**pushsound**|optional|**String**: Push Notification Sound. Sound name (including extension) configured by the user for notifications|
+|**favoritesound**|optional|**String**: Push Notification Favorite Sound. Sound name (including extension) configured to favorite user notifications|
 |**lang**|optional|**String**: User language for custom push notification **Default**: en-US|
 
 ### State Machine
