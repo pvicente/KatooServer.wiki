@@ -19,5 +19,5 @@ JSON:
 }
 ```
 
-### 403 Not found
+### 404 Not found
 There aren't contacts for **appid**
