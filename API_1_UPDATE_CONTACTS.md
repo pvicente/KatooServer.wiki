@@ -14,6 +14,8 @@ https://katooserver.herokuapp.com/1/google/contacts/:appid
 |**name**|optional|**String**: Name of contact (Default None if not exist-> get from roster)|
 |**favorite**|optional|**Boolean**: in favorite group (Default False if not exist)|
 
+** String values can be cleared with " " blank space.
+
 ### State Machine
 |**appid**|**Status Connected**|**Actions**|
 |:-------------|:--|:--|:--|:--|:--|
