@@ -46,7 +46,7 @@ True or False
 ok when **success == True** or string message when **success == False**
 
 ###background_time
-Client app background time
+Client app background time in seconds
 
 ###resource_prefix
 XMPP resource prefix sent to server for each XMPP connection. (Useful to detect katoo resources in XMPP)
