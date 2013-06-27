@@ -11,8 +11,8 @@ https://katooserver.herokuapp.com/1/google/contacts/:appid
 |:-------------|:--|:--|
 |**appid**|required|**String**: Application ID|
 |**jid**|required|**String**: Bare JID of contact to updated|
-|**name**|optional|**String**: Name of contact (Default None -> get from roster)|
-|**favorite**|optional|**Boolean**: in favorite group (Not Default if not Present)|
+|**name**|optional|**String**: Name of contact (Default None if not exist-> get from roster)|
+|**favorite**|optional|**Boolean**: in favorite group (Default False if not exist)|
 
 ### State Machine
 |**appid**|**Status Connected**|**Actions**|
