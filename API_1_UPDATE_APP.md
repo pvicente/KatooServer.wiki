@@ -19,6 +19,8 @@ https://katooserver.herokuapp.com/1/google/:appid
 |**favoritesound**|optional|**String**: Push Notification Favorite Sound. Sound name (including extension) configured to favorite user notifications|
 |**lang**|optional|**String**: User language for custom push notification
 
+** String values can be cleared with " " blank space.
+
 ### State Machine
 |**appid**|**Status Connected**|**Actions**|
 |:-------------|:--|:--|:--|:--|:--|
