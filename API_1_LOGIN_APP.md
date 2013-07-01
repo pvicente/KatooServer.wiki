@@ -4,7 +4,7 @@
 Login of appid in KatooServer
 
 ###Resource URL
-https://katooserver.herokuapp.com/1/google:appid
+https://katooserver.herokuapp.com/1/google/:appid
 
 |**Parameters**|   |   |
 |:-------------|:--|:--|
