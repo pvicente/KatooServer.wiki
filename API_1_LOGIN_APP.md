@@ -31,8 +31,10 @@ https://katooserver.herokuapp.com/1/google:appid
 **JSON**
 ```
 {
-  "success": True, 
-  "reason": "ok"
+ "success": True, 
+ "reason": "ok",
+ "background_time": 180,
+ "resource_prefix": "katooserver"
 }
 ```
 
@@ -41,7 +43,9 @@ https://katooserver.herokuapp.com/1/google:appid
 ```
 {
   "success": False, 
-  "reason": "Already logged"
+  "reason": "Already logged",
+  "background_time": 180,
+  "resource_prefix": "katooserver"
 }
 ```
 
@@ -50,3 +54,9 @@ True or False
 
 ###reason
 ok when **success == True** or string message when **success == False**
+
+###background_time
+Client app background time in seconds
+
+###resource_prefix
+XMPP resource prefix sent to server for each XMPP connection. (Useful to detect katoo resources in XMPP)
