@@ -18,7 +18,6 @@ https://katooserver.herokuapp.com/1/google/:appid
 |**pushsound**|optional|**String**: Push Notification Sound. Sound name (including extension) configured by the user for notifications|
 |**favoritesound**|optional|**String**: Push Notification Favorite Sound. Sound name (including extension) configured to favorite user notifications|
 |**lang**|optional|**String**: User language for custom push notification|
-|**shortname**|optional|**Boolean**: Use short names in roster information **Default**: False|
 
 ** String values can be cleared with " " blank space.
 
