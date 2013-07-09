@@ -46,7 +46,8 @@ https://katooserver.herokuapp.com/1/google/:appid
   "success": False, 
   "reason": "Already logged",
   "background_time": 180,
-  "resource_prefix": "katooserver"
+  "resource_prefix": "katooserver",
+  "priority": 0
 }
 ```
 
