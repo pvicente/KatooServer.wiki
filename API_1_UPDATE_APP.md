@@ -35,7 +35,8 @@ https://katooserver.herokuapp.com/1/google/:appid
  "success": True, 
  "reason": "ok",
  "background_time": 180,
- "resource_prefix": "katooserver"
+ "resource_prefix": "katooserver",
+ "gtalk_priority": 24
 }
 ```
 
@@ -50,3 +51,6 @@ Client app background time in seconds
 
 ###resource_prefix
 XMPP resource prefix sent to server for each XMPP connection. (Useful to detect katoo resources in XMPP)
+
+###gtalk_priority
+Priority of Gtalk protocol to configure client priority states
