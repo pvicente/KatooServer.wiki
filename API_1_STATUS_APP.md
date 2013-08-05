@@ -22,6 +22,6 @@ https://katooserver.herokuapp.com/1/google/:appid
 **JSON**
 ```
 {
- "resource_connected": True
+ "resource_connected": true
 }
 ```
