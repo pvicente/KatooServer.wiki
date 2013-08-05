@@ -10,6 +10,13 @@ https://katooserver.herokuapp.com/1/google/:appid
 |:-------------|:--|:--|
 |**appid**|required|**String**: Application ID|
 
+### State Machine
+|**appid**|**Connected**|**Actions**|
+|:-------------|:--|:--|:--|:--|:--|
+| Found | T | OK Response  |
+| Found | F | 404 Not Found |
+| Not found | - | 404 Not Found |
+
 ###OK Response
 
 **JSON**
