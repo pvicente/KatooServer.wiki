@@ -13,6 +13,7 @@ https://katooserver.herokuapp.com/1/google/contacts/:appid
 |**jid**|required|**String**: Bare JID of contact to updated|
 |**contactName**|optional|**String**: Name of contact (If blank take default name from roster)|
 |**favorite**|optional|**Boolean**: in favorite group (Default False if not exist)|
+|**snoozepush**|optional|**Integer**: seconds while push notifications will be disabled from now|
 
 ** String values can be cleared with " " blank space.
 
