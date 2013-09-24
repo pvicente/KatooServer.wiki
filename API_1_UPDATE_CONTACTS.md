@@ -14,8 +14,7 @@ https://katooserver.herokuapp.com/1/google/contacts/:appid
 |**contactName**|optional|**String**: Name of contact (If blank take default name from roster)|
 |**favorite**|optional|**Boolean**: in favorite group (Default False if not exist)|
 |**snoozePushTime**|optional|**Integer**: seconds while push notifications will be disabled from now (Default: blank. 0 means forever-implemented as 365 days counter)|
-|**notifyWhenAvailable**|optional|**Integer**: notify when contact will be available in the next seconds (Default blank. 0 means forever)|
-
+|**notifyWhenAvailable**|optional|**Integer**: notify when contact will be available in the next seconds (Default blank. 0 means forever-implemented as 365 days counter)|
 
 ** String values can be cleared with " " blank space.
 
