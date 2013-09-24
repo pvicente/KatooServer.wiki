@@ -20,3 +20,9 @@ Resources to manage app messages
 Resources to manage app contacts
 
 * [PUT /1/google/contacts/:appid](API_1_UPDATE_CONTACTS) - Update contact of **appid**
+
+## Presence Methods
+Resources to manage contacts presence notifications
+
+* [PUT /1/google/presence/:appid](API_1_UPDATE_PRESENCE) - Update contact presence notification of **appid**
+
