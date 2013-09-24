@@ -11,7 +11,7 @@ https://katooserver.herokuapp.com/1/google/presence/:appid
 |:-------------|:--|:--|
 |**appid**|required|**String**: Application ID|
 |**jid**|required|**String**: Bare JID of contact to updated|
-|**oneFireAvailable**|optional|**Boolean**: notify only next time available (Default False if not exist)|
+|**nextTimeAvailable**|optional|**Boolean**: notify only next time available (Default False if not exist)|
 
 ** String values can be cleared with " " blank space.
 
