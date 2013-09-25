@@ -25,3 +25,11 @@ In custom we can set extra notification parameters with functional purposes in a
 |**custom**|**Dict**: jid: user identifier (ex: jj@gmail.com)
 
 **{} encloses string format
+
+###Application Event
+|**Parameters****|   |
+|:-------------|:--|
+|**alert**|**String**: chat message with the following "{favorite_emoji or ''}{Contact Name (max 2 words)}:{message}"|
+|**badge**|**Integer**: an application count about notifications not read|
+|**sound**|**String**: favorite sound or normal sound|
+|**custom**|**Dict**: jid: user identifier (ex: jj@gmail.com)
