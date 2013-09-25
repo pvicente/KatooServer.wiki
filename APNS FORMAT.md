@@ -22,14 +22,15 @@ In custom we can set extra notification parameters with functional purposes in a
 |**alert**|**String**: chat message with the following "{favorite_emoji or ''}{Contact Name (max 2 words)}:{message}"|
 |**badge**|**Integer**: an application count about notifications not read|
 |**sound**|**String**: favorite sound or normal sound|
-|**custom**|**Dict**: jid: user identifier (ex: jj@gmail.com)
+|**custom**|**Dict**: **jid**: user identifier (ex: jj@gmail.com)
 
 **{} encloses string format
 
-###Application Event
+###Application User Event
 |**Parameters****|   |
 |:-------------|:--|
-|**alert**|**String**: chat message with the following "{favorite_emoji or ''}{Contact Name (max 2 words)}:{message}"|
+|**alert**|**String**: message with the following "{favorite_emoji or ''}{Contact Name (max 2 words)}:{application user event}"|
 |**badge**|**Integer**: an application count about notifications not read|
 |**sound**|**String**: favorite sound or normal sound|
-|**custom**|**Dict**: jid: user identifier (ex: jj@gmail.com)
+|**custom**|**Dict**: **jid**: user identifier (ex: jj@gmail.com), **ignore**: true|false if app can ignore it in foreground
+
