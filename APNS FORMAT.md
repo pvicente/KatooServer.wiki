@@ -7,20 +7,21 @@ A push notification is a JSON document in apple binary format
 
 [Here](https://developer.apple.com/library/ios/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/Chapters/ApplePushService.html) there is a reference to apple developer docs.
 
-All push notifications have a common fields like: token, message, badgenumber, sound.
+All push notifications have a common fields like:
 
-But Notifications can have extra parameters and they can be used by applications to notify about some application events.
+* **alert**
+* **badge**
+* **sound**
+* **custom**
+
+In custom we can set extra notification parameters with functional purposes in application
 
 ###Chat Message Format
-|**Parameters**|   |   |
-|:-------------|:--|:--|
-|**appid**|required|**String**: Application ID|
-|**token**|optional|**String**: OAUTH2 token to login with Google XMPP service|
-|**refreshtoken**|optional|**String**: OAUTH2 refresh token to generate new tokens|
-|**resource**|optional|**String**: xmpp resource of app
-|**pushtoken**|optional|**String**: Push Notification Token. Client identifier to be used with the APNS to send notifications. Empty String if client doesn't have enabled push notifications |
-|**badgenumber**|optional|**Integer**: Badge number of app
-|**pushsound**|optional|**String**: Push Notification Sound. Sound name (including extension) configured by the user for notifications|
-|**favoritesound**|optional|**String**: Push Notification Favorite Sound. Sound name (including extension) configured to favorite user notifications|
-|**lang**|optional|**String**: User language for custom push notification|
+|**Parameters****|   |
+|:-------------|:--|
+|**alert**|**String**: chat message with the following "{favorite_emoji or ''}{Contact Name (max 2 words)}:{message}"|
+|**badge**|**Integer**: an application count about notifications not read|
+|**sound**|**String**: favorite sound or normal sound|
+|**custom**|**Dict**: jid: user identifier (ex: jj@gmail.com)
 
+**{} encloses string format
