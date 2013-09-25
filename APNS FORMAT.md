@@ -24,8 +24,6 @@ In custom we can set extra notification parameters with functional purposes in a
 |**sound**|**String**: favorite sound or normal sound|
 |**custom**|**Dict**: **jid**: user identifier (ex: jj@gmail.com)
 
-**{} encloses string format
-
 ###Application User Event
 |**Parameters****|   |
 |:-------------|:--|
@@ -34,3 +32,4 @@ In custom we can set extra notification parameters with functional purposes in a
 |**sound**|**String**: favorite sound or normal sound|
 |**custom**|**Dict**: **jid**: user identifier (ex: jj@gmail.com), **ignore**: true or false (if app can ignore it in foreground), **type**: type message string|
 
+**{} encloses string format
