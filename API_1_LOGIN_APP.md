@@ -49,7 +49,7 @@ https://katooserver.herokuapp.com/1/google/:appid
   "background_time": 180,
   "resource_prefix": "katooserver",
   "gtalk_priority": 24,
-  "adsgift": False
+  "ads_gift": False
 }
 ```
 
@@ -68,5 +68,5 @@ XMPP resource prefix sent to server for each XMPP connection. (Useful to detect 
 ###gtalk_priority
 Priority of Gtalk protocol to configure client priority states
 
-###adsgift
-True or False if we are doing gifts for ads 
+###ads_gift
+True or False if we are giving ads for free
