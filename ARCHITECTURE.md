@@ -1,0 +1,1 @@
+![Katoo-Architecture-Diagram.jpg](https://bitbucket.org/repo/KdqM5B/images/2361669359-Katoo-Architecture-Diagram.jpg)
