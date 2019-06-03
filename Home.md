@@ -2,7 +2,7 @@
 
 Welcome to KatooServer wiki!. Here you can see doucmentation resources about this project.
 
-##Resources
+## Resources
 * [API](API)
 * [APPLE PUSH NOTIFICATION FORMAT](APNS-FORMAT)
 * [ARCHITECTURE DIAGRAM](ARCHITECTURE)
