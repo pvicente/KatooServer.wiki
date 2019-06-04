@@ -3,9 +3,10 @@
 Welcome to KatooServer wiki!. Here you can see doucmentation resources about this project.
 
 ## Resources
+* [ARCHITECTURE DIAGRAM](ARCHITECTURE)
 * [API](API)
 * [APPLE PUSH NOTIFICATION FORMAT](APNS-FORMAT)
-* [ARCHITECTURE DIAGRAM](ARCHITECTURE)
+
 
 ## Wiki features
 
